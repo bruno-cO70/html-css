@@ -39,11 +39,9 @@ section#home >h1{
     margin: 30px 0px;
 }
 section#home .flex-home{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
     gap: 10px;
 }
 section#home p.cont{
@@ -101,7 +99,7 @@ footer a{
 }
 @media (min-width: 768px){
     section#grid{
-        grid-template-columns: 120px auto 120px;
+        grid-template-columns: 120px 1fr 120px;
         grid-template-rows: 500px 500px 500px;
     }
     section#produtos .flex-produto{
