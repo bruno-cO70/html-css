@@ -36,7 +36,7 @@ section#home >h1{
     text-align: center;
     background-color: lightgray;
     border-radius: 10px;
-    margin: 20px 0px;
+    margin: 30px 0px;
 }
 section#home .flex-home{
     display: flex;
@@ -58,7 +58,7 @@ section#produtos > h1{
     text-align: center;
     background-color: lightgray;
     border-radius: 10px;
-    margin: 20px 0px;    
+    margin: 30px 0px;    
 }
 section#produtos .flex-produto{
     display: flex;
@@ -75,7 +75,7 @@ section#contato > h1{
     text-align: center;
     background-color: lightgray;
     border-radius: 10px;
-    margin: 20px 0px;
+    margin: 30px 0px;
 }
 section#contato .flex-contato{
     display: flex;
@@ -89,7 +89,7 @@ section#contato p.cont{
     height: 100px;
 }
 footer{
-    margin-top: 20px;
+    margin-top: 30px;
     text-align: center;
     padding: 20px;
     background-color: black;
@@ -98,4 +98,23 @@ footer{
 footer a{
     text-decoration: none;
     color: white;
+}
+@media (min-width: 768px){
+    section#grid{
+        grid-template-columns: 120px auto 120px;
+        grid-template-rows: 500px 500px 500px;
+    }
+    section#produtos .flex-produto{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+    section#produtos p.cont{
+        flex: 1;
+    }
+    section#contato .flex-contato{
+        justify-content: space-around;
+    }
+    section#contato p.cont{
+        flex: 1;
+    }   
 }
