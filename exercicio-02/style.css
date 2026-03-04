@@ -24,7 +24,7 @@ header > menu > a:hover{
     color: lightgray;
 }
 section#grid{
-    height: 100vh;
+    min-height: 100vh;
     width: 100%;
     display: grid;
     grid-template-columns: 50px auto 50px;
@@ -63,11 +63,11 @@ section#produtos > h1{
 section#produtos .flex-produto{
     display: flex;
     flex-direction: column;
+    gap: 20px;
 }
 section#produtos p.cont{
     background-color: lightgray;
     border-radius: 10px;
-    margin: 10px;
     height: 100px;
     text-align: center;
 }
@@ -80,11 +80,22 @@ section#contato > h1{
 section#contato .flex-contato{
     display: flex;
     flex-direction: row;
+    gap: 20px;
 }
 section#contato p.cont{
     background-color: lightgray;
     border-radius: 10px;
-    margin: 10px;
     width: 30%;
     height: 100px;
+}
+footer{
+    margin-top: 20px;
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: lightgray;
+}
+footer a{
+    text-decoration: none;
+    color: white;
 }
