@@ -1,0 +1,89 @@
+@charset "UTF-8";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: gray;
+    padding: 40px;
+    text-align: center;
+    width: 100%;
+}
+header > menu > a{
+    color: white;
+    text-decoration: none;
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 10px;
+}
+header > menu > a:hover{
+    background-color: white;
+    color: lightgray;
+}
+section#grid{
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 50px auto 50px;
+}
+section#home, section#produtos, section#contato{
+    grid-column: 2/3;
+}
+section#home >h1{
+    text-align: center;
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 10px;
+}
+section#home .flex-home{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+section#home p.cont{
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 10px;
+    width: 40%;
+    height: 150px;
+    text-align: center;
+}
+section#produtos > h1{
+    text-align: center;
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 10px;    
+}
+section#produtos .flex-produto{
+    display: flex;
+    flex-direction: column;
+}
+section#produtos p.cont{
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 10px;
+    height: 100px;
+    text-align: center;
+}
+section#contato > h1{
+    text-align: center;
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 10px;
+}
+section#contato .flex-contato{
+    display: flex;
+    flex-direction: row;
+}
+section#contato p.cont{
+    background-color: lightgray;
+    border-radius: 10px;
+    margin: 10px;
+    width: 30%;
+    height: 100px;
+}
