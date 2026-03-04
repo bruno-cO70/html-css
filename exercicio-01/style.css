@@ -1,0 +1,253 @@
+    @charset "UTF-8";
+
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1em; 
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+    main#main, section#sobre, section#projeto, section#produtos{
+        scroll-margin-top: 100px;
+    }
+    div#container{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 100px auto auto auto auto 75px;
+        width: 99vw;
+        min-height: 100vh;
+    }
+    header{
+        background-color: rgba(128, 128, 128, 0.990);
+        text-align: center;
+        padding-top: 40px;
+        font-size: 1em;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
+    }
+    header >menu > nav > a{
+        margin: 20px;
+        text-decoration: none;
+        color: white;
+        background-color: rgb(83, 83, 83);
+        padding: 10px;
+        border-radius: 10px;
+    }
+    header >menu > nav > a:hover{
+        background-color: white;
+        color: gray;
+        transition: backgroun-color 0.5s,color 0.5s;
+    }
+    main{
+        display: grid;
+        grid-template-columns: 100px 1fr 100px;
+        grid-template-rows: 200px 1fr;
+        height: 700px;
+        text-align: center;
+        background-image: url(img/pexels-life-of-pix-316902.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    main > article >h1{
+        color: white;
+        text-align: center;
+        padding: 15px;
+        background-color: rgba(255, 255, 255, 0.115);
+        border-radius: 10px;
+        box-shadow: 2px 2px 5px rgba(255, 255, 255, 0.508);
+    }
+    main > article#pri{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: 2/3;
+    grid-row: 1/2;
+    }
+    main > article#sec{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    }
+    main > article#sec > h1{
+        height: 70%;
+        width: 30%;
+    }
+    section#sobre{
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        grid-template-rows: 150px 1fr;
+        height: auto;
+        min-height: 600px;
+    }
+    section#sobre > h1{
+        margin: auto;
+        font-size: 1.2em;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.118);
+        border-radius: 10px;
+        border:  2px solid black;
+    }
+    section#sobre > .flex{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; 
+        align-items: center;
+        grid-column: 2/3;
+        grid-row: 2/3;
+        padding: 20px;
+        width: 100%;
+    }
+    section#sobre p.cont{
+        text-align: justify;
+        font-size: 1.2em;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.118);
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.615);
+        border-radius: 10px;
+        max-width: 30%;
+        flex-grow: 0;
+        height: 300px;
+    }
+    section#sobre img{
+        width: 200px;
+        height: 200px;
+    }
+    section#projeto{
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        grid-template-rows: 200px 1fr;
+        height: 700px;
+        background-image: url(img/back-project.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    section#projeto > h1{
+        grid-column: 2/3;
+        grid-row: 1/2;
+        margin: auto;
+        color: white;
+        font-size: 1.2em;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.118);
+        border-radius: 10px;
+        border:  2px solid black;
+    }
+    section#projeto > .flex{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        grid-column: 1/2;
+        grid-row: 2/3;
+        padding: 20px;
+    }
+    section#projeto p.cont{
+        text-align: justify;
+        font-size: 1.2em;
+        padding: 20px;
+        background-color:  rgba(0, 0, 0, 0.115);
+        color: white;
+        box-shadow: 2px 2px 5px rgba(255, 255, 255, 0.441);
+        border-radius: 10px;
+        max-width: 30%;
+        flex-grow: 0;
+        height: 300px;
+    }
+    section#projeto img{
+        height: 200px;
+        width: 200px;
+    }
+    section#produtos{
+        display: grid;
+        grid-template-columns: 100px auto 100px;
+        grid-template-rows: 200px auto;
+        height: 600px;
+    }
+    section#produtos > h1{
+        grid-column: 2/3;
+        grid-row: 1/2;
+        margin: auto;
+        font-size: 1.2em;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.118);
+        border-radius: 10px;
+        border:  2px solid black;
+    }
+    section#produtos div.flex{
+        grid-column: 2/3;
+        grid-row: 2/3;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+    }
+    section#produtos p.cont{
+        text-align: justify;
+        font-size: 1.2em;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.118);
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.615);
+        border-radius: 10px;
+        max-width: 30%;
+        flex-grow: 0;
+        height: 300px;
+    }
+    footer{
+        background-color: gray;
+        text-align: center;
+    }
+    footer > p{
+        margin-top: 35px;
+        color: white;
+    }
+    footer > p >a{
+        text-decoration: none;
+        color: rgb(184, 184, 184);
+    }
+    section#sobre p.cont {
+        transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+        cursor: pointer; 
+    }
+
+    section#sobre p.cont:hover {
+        transform: translateY(-10px);
+        background-color: rgba(0, 0, 0, 0.2); 
+        box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.4);
+    }
+        section#projeto p.cont {
+        transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+        cursor: pointer; 
+    }
+        section#projeto p.cont:hover {
+        transform: translateY(-10px); 
+        background-color: rgba(0, 0, 0, 0.2); 
+        box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.7); 
+    }
+    section#produtos p.cont {
+        transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+        cursor: pointer; 
+    }
+    section#produtos p.cont:hover {
+        transform: translateY(-10px); 
+        background-color: rgba(0, 0, 0, 0.2); 
+        box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.4); 
+    }
+    h1.card{
+        transition: transform 0.3s ease, box-shadow 0.3s ease, back-ground-color 0.3s ease;
+        cursor: pointer;
+    }
+    h1.card:hover{
+        transform: translateY(-10px);
+        background-color: rgba(0, 0, 0, 0.2);
+        box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.7);
+    }
+    

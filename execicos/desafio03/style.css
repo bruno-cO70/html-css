@@ -1,0 +1,142 @@
+@font-face {
+    font-family: 'idrod';
+    src: url(fonte/idroid.otf);
+}
+
+:root {
+    --green-500: #81CA22;
+    --green-700: #72A035;
+    --gray-100: #498000;
+    --gray-200: #607A3D;
+    --gray-300: #4F5C3D;
+    --gray-400: #34382F;
+    --gray-500: #b8b7b7;
+    --white: #FFFFFF;
+}
+
+body {
+    padding: 0%;
+    margin: 0%;
+    background-color: var(--green-700);
+    text-align: center;
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--green-500), var(--gray-100));
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h2 {
+    text-align: center;
+    color: white;
+    background: none;
+    font-family: none;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    text-shadow: #34382F 1px 1px 2px;
+}
+
+main {
+    background-color: white;
+    color: black;
+    min-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 0px 0px 20px 20px;
+    margin-bottom: 30px;
+}
+
+nav {
+    text-align: left;
+}
+
+nav a:hover {
+    background-color: var(--gray-100);
+    color: var(--gray-500);
+    border: #34382F;
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+nav a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    transition-duration: 0.5s;
+}
+
+h1 {
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: #34382F 1px 1px 2px;
+}
+
+h2 {
+    font-family: 'idrod';
+    text-align: left;
+    color: var(--gray-400);
+    background-image: linear-gradient(to right, var(--green-500), var(--white) 80%);
+}
+
+p {
+    text-align: justify;
+    font-size: large;
+    line-height: 1.5;
+}
+
+img {
+    width: 100%;
+
+}
+
+#bugdroid {
+    width: 300px;
+    margin: auto;
+
+}
+
+strong a {
+    text-decoration: none;
+    color: var(--green-500);
+
+}
+
+section#qs {
+    background-color: var(--green-700);
+    border-radius: 20px;
+}
+
+section#qs>p {
+    margin: 20px;
+    padding: 0px 10px 10px 10px;
+}
+h3 {
+    color: white;
+    text-align: left;
+    padding: 5px 0px 5px 10px;
+    background-color: var(--gray-100);
+    border-radius: 10px 10px 0px 0px;
+}
+
+ul {
+    text-align: left;
+    padding: 0px 20px 20px 40px;
+    columns: 2;
+    list-style-type: square;
+}
+
+footer {
+    background-color: #34382F;
+    padding: 20px;
+    color: white;
+}
+
+footer strong {
+    text-decoration: none;
+    color: var(--green-500);
+}

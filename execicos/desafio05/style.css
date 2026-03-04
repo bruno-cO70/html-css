@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Great+Vibes&family=Passion+One:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Great+Vibes&family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Sriracha';
+    font-size: larger;
+}
+
+main {
+    border: 2px solid black;
+}
+
+p {
+    white-space: pre-line;
+    font-family: 'Sriracha';
+    padding: 20px;
+    margin-left: 0;
+}
+section{
+        border: 2px solid black;
+}
+
+section.normal {
+    height: 50vh;
+}
+
+section.img-1 p {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-shadow: 1px 1px 1px black;
+    padding: 20px;
+    margin-left: 0;
+}
+
+img {
+    width: 100%;
+}
+
+section.img-2 p {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-shadow: 1px 1px 1px black;
+    padding: 20px;
+    margin-left: 0;
+}
+
+section.img-1 {
+    color: white;
+    background-size: cover;
+    background-image: url(img/background001.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+}
+
+section.img-2 {
+    background-size: cover;
+    color: white;
+    background-image: url(img/background002.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

@@ -1,0 +1,23 @@
+body {
+    /* 1. Definindo a imagem de fundo */
+    background-image: url('img/espaco.jpg');
+    
+    /* 2. Ajustes do Fundo (Essenciais!) */
+    background-size: cover;      /* Faz a imagem cobrir a tela inteira sem repetir */
+    background-position: center center; /* Centraliza a imagem do espaço */
+    background-attachment: fixed; /* (Opcional) O fundo fica parado se rolar a tela */
+    background-repeat: no-repeat; /* Garante que não repita */
+    
+    /* 3. Centralizando o Astronauta na tela (Flexbox) */
+    height: 100vh; /* Força o corpo a ter 100% da altura da tela */
+    margin: 0;     /* Remove margens padrão que atrapalham */
+    display: flex;
+    justify-content: center; /* Alinha na horizontal (esquerda-direita) */
+    align-items: center;     /* Alinha na vertical (cima-baixo) */
+}
+
+/* 4. Controle o tamanho do astronauta se precisar */
+.astronauta {
+    max-width: 50%; /* Ele vai ocupar metade da largura da tela, por exemplo */
+    height: auto;   /* Mantém a proporção */
+}

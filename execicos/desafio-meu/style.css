@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand');
+
+body{
+    background-image: linear-gradient(to right, #D4C2AD, #EFDFCC);
+    font-family: 'Edu AU VIC WA NT Hand', cursive;
+    padding: 0%;
+    margin: 0%;
+}
+header{
+    text-align: center;
+    background-color: #66796B;
+    padding: 30px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    box-shadow: 1px 1px 1px  #66796B;
+}
+nav a:hover{
+    background-color: white;
+    color: #66796B;
+    padding: 10px;
+    border-radius: 10px;
+    transition-duration: 0.5s;
+}
+section{
+    background-color: #D7A184;
+    margin: 100px;
+    border: 2px solid #66796B;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 1px 1px 5px #66796B;
+    border-radius: 10px;
+}
+section h2:hover{
+    padding: 10px;
+    color: #D7A184;
+    background-color: #715649;
+    border-radius: 10px;
+    transition-duration: 0.5s;
+
+}
+h2{
+    color: #715649;
+}
+img{
+    border-radius: 20px;
+    border: 2px solid #66796B;
+    height: 315px;
+    width: 400px;
+    box-shadow: 1px 1px 5px #66796B;
+}
+img:hover{
+    transition: all 0.5s ease-in-out;
+}
+p{
+    padding: 10px;
+    font-size: larger;
+}
+footer{
+    text-align: center;
+    background-color: #BA8E7A;
+    padding: 20px;
+}

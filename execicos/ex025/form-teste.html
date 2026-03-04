@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste formulário</title>
+</head>
+<body>
+    <h1>Testando formulários</h1>
+    <form action="cadastro.php" method="get">
+        <p>
+            <label for="inome">Nome</label>
+            <input type="text" name="nome" id="inome" autocomplete="name" placeholder="Digite o seu nome" minlength="4" maxlength="20">
+        </p>
+        <p>
+            <label for="isob">Sobrenome:</label>
+            <input type="text" name="sob" id="isob" autocomplete="name" placeholder="Digite o seu sobrenome" minlength="4" maxlength="30">
+        </p>
+        <p>
+            <label for="iage">Idade</label>
+            <input type="number" name="age" id="iage" minlength="0" max="130">
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>
